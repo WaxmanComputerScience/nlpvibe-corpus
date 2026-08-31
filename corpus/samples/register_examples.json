@@ -1,0 +1,41 @@
+{
+ "_about": "A handful of REAL Babylonian Talmud segments (William Davidson Edition, Sefaria, CC-BY-NC), curated for a legal-vs-narrative register contrast. Shipped so chapters 4/5/9 can show real corpus text on the page without a network call, alongside the synthetic stand-ins used for the deterministic classification demos. Regenerate with corpus/samples/build_register_examples.py.",
+ "_attribution": "Text: William Davidson Edition of the Koren Noé Talmud, via Sefaria (sefaria.org), licensed CC-BY-NC 4.0. Hebrew/Aramaic vocalized; HTML markup stripped via Daf.*_clean().",
+ "segments": [
+  {
+   "ref": "Berakhot 2a",
+   "segment": 1,
+   "register": "halakhah",
+   "hebrew": "וַחֲכָמִים אוֹמְרִים: עַד חֲצוֹת.",
+   "english": "The Rabbis say: The time for the recitation of the evening Shema is until midnight."
+  },
+  {
+   "ref": "Bava Metzia 21a",
+   "segment": 6,
+   "register": "halakhah",
+   "hebrew": "מַתְנִי׳ אֵלּוּ מְצִיאוֹת שֶׁלּוֹ, וְאֵלּוּ חַיָּיב לְהַכְרִיז.",
+   "english": "MISHNA: In a case where one discovers lost items, which found items belong to him, and for which items is one obligated to proclaim his find so that the owner of the lost items can come and reclaim them?"
+  },
+  {
+   "ref": "Bava Metzia 21a",
+   "segment": 9,
+   "register": "halakhah",
+   "hebrew": "רַבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר אוֹמֵר: כׇּל כְּלֵי אַנְפּוּרְיָא אֵין חַיָּיב לְהַכְרִיז.",
+   "english": "Rabbi Shimon ben Elazar says: If one finds any anpurya vessels, since their shape is uniform and they are indistinguishable, he is not obligated to proclaim his find."
+  },
+  {
+   "ref": "Gittin 56a",
+   "segment": 4,
+   "register": "aggadah",
+   "hebrew": "אָמַר רַבִּי יוֹחָנָן: עִנְוְותָנוּתוֹ שֶׁל רַבִּי זְכַרְיָה בֶּן אַבְקוּלָס, הֶחְרִיבָה אֶת בֵּיתֵנוּ, וְשָׂרְפָה אֶת הֵיכָלֵנוּ, וְהִגְלְתָנוּ מֵאַרְצֵנוּ.",
+   "english": "Rabbi Yoḥanan says: The excessive humility of Rabbi Zekharya ben Avkolas destroyed our Temple, burned our Sanctuary, and exiled us from our land."
+  },
+  {
+   "ref": "Gittin 56a",
+   "segment": 11,
+   "register": "aggadah",
+   "hebrew": "הֲוָה שְׁלִיפָא מְסָאנָא, אֲמַרָה: אִיפּוֹק וְאֶחְזֵי אִי מַשְׁכַּחְנָא מִידֵּי לְמֵיכַל. אִיתִיב לַהּ פַּרְתָּא בְּכַרְעַאּ, וּמִתָה.",
+   "english": "She had just removed her shoes, but she said: I will go out myself and see if I can find something to eat. She stepped on some dung, which stuck to her foot, and, overcome by disgust, she died."
+  }
+ ]
+}

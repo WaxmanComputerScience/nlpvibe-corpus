@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nlpvibe-corpus"
+version = "0.1.0"
+description = "Babylonian Talmud corpus helper (Sefaria / William Davidson) for the NLP with Vibe Coding course."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Joshua Waxman"}]
+dependencies = []   # pure standard library; matplotlib/nltk are per-chapter, not corpus deps
+
+[project.urls]
+Homepage = "https://github.com/WaxmanComputerScience/NLP_Vibe"
+
+[tool.setuptools]
+packages = ["corpus", "corpus.samples"]
+
+[tool.setuptools.package-data]
+"corpus.samples" = ["*.json"]
